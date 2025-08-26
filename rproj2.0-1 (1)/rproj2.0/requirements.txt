@@ -1,0 +1,16 @@
+pywin32
+discord.py
+psutil
+pyaudio
+pynput
+winsdk
+comtypes
+pycaw
+mss
+cryptography
+Pillow
+pycryptodome
+requests
+sounddevice
+opencv-python
+aiohttp
